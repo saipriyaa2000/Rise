@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flavour & Friends | Food Blog</title>
+    <meta
+      name="description"
+      content="A simple and stylish food blogging website for recipes, kitchen tips, and seasonal favorites."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav container">
+        <a class="brand" href="#top">Flavour & Friends</a>
+        <div class="nav-links">
+          <a href="#recipes">Recipes</a>
+          <a href="#stories">Stories</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+
+      <section class="hero-grid container" id="top">
+        <article class="hero-copy">
+          <p class="eyebrow">Fresh recipes • cozy kitchen notes • easy meals</p>
+          <h1>Cook with joy, share every delicious moment.</h1>
+          <p class="lead">
+            Discover weeknight dinners, colorful brunch ideas, and comforting bakes
+            from a warm, food-loving corner of the internet.
+          </p>
+          <a class="button" href="#recipes">Browse recipes</a>
+        </article>
+
+        <aside class="hero-card" aria-label="Featured dish summary">
+          <span class="badge">This week’s favorite</span>
+          <h2>Golden Garlic Pasta</h2>
+          <p>
+            Silky noodles, roasted garlic, lemon zest, and a sprinkle of herbs for
+            a quick dinner everyone will ask for again.
+          </p>
+          <ul>
+            <li>25 minutes</li>
+            <li>Vegetarian</li>
+            <li>One pan</li>
+          </ul>
+        </aside>
+      </section>
+    </header>
+
+    <main>
+      <section class="container section" id="recipes">
+        <div class="section-heading">
+          <p class="eyebrow">Popular posts</p>
+          <h2>Fresh ideas for the table</h2>
+        </div>
+        <div class="card-grid">
+          <article class="card">
+            <h3>Sunset Tomato Toast</h3>
+            <p>Charred tomatoes, whipped ricotta, basil, and a drizzle of honey.</p>
+          </article>
+          <article class="card">
+            <h3>Spiced Citrus Salad</h3>
+            <p>Crunchy greens, orange slices, pistachios, and a bright citrus vinaigrette.</p>
+          </article>
+          <article class="card">
+            <h3>Maple Banana Bread</h3>
+            <p>Soft, moist, and perfect for slow weekend mornings with coffee.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="container section" id="stories">
+        <div class="section-heading">
+          <p class="eyebrow">From the kitchen</p>
+          <h2>Little stories, big flavor</h2>
+        </div>
+        <div class="story-grid">
+          <article class="story-card">
+            <h3>Why I keep a jar of roasted garlic on hand</h3>
+            <p>It turns soups, toast, and pasta into something instantly cozy.</p>
+          </article>
+          <article class="story-card">
+            <h3>3 pantry staples that make any meal feel special</h3>
+            <p>Lemon, chili flakes, and good olive oil can change everything.</p>
+          </article>
+          <article class="story-card">
+            <h3>How to build a weekend brunch board</h3>
+            <p>Layer fruit, pastries, eggs, and a few savory bites for an easy spread.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="container section contact-wrap" id="contact">
+        <article class="contact-card">
+          <p class="eyebrow">Stay in the loop</p>
+          <h2>Get new recipes every Friday</h2>
+          <p>Join the newsletter for simple meal ideas, kitchen tips, and cozy weekend inspiration.</p>
+        </article>
+        <form class="contact-card form-card">
+          <label for="name">Name</label>
+          <input id="name" type="text" placeholder="Your name" />
+          <label for="email">Email</label>
+          <input id="email" type="email" placeholder="you@example.com" />
+          <button class="button" type="button">Subscribe</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> Flavour & Friends. Made for sharing delicious moments.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
